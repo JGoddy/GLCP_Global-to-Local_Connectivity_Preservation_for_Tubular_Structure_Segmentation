@@ -1,6 +1,13 @@
 import torch
-from nnunetv2.training.loss.dice import SoftDiceLoss, MemoryEfficientSoftDiceLoss, SoftSkeletonRecallLoss
-from nnunetv2.training.loss.robust_ce_loss import RobustCrossEntropyLoss, TopKLoss
+
+
+#from nnunetv2.training.loss.dice import SoftDiceLoss, MemoryEfficientSoftDiceLoss, SoftSkeletonRecallLoss
+#from nnunetv2.training.loss.robust_ce_loss import RobustCrossEntropyLoss, TopKLoss
+
+from loss_GLCP.dice import SoftDiceLoss, MemoryEfficientSoftDiceLoss, SoftSkeletonRecallLoss
+from loss_GLCP.robust_ce_loss import RobustCrossEntropyLoss, TopKLoss
+
+
 from nnunetv2.utilities.helpers import softmax_helper_dim1
 from torch import nn
 
